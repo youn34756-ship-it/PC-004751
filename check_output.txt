@@ -1,4 +1,4 @@
-lean -j1 -o Foundation.olean Foundation.lean
+lean -j4 -o Foundation.olean Foundation.lean
 'BLTP.Bessel.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Bessel.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.compareK' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -12,14 +12,14 @@ lean -j1 -o Foundation.olean Foundation.lean
 'BLTP.Bessel.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.dS' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Geometry.olean Geometry.lean
+lean -j4 -o Geometry.olean Geometry.lean
 'BLTP.Path.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.dmono' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.wLag' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.fLag' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.change' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Motion.olean Motion.lean
+lean -j4 -o Motion.olean Motion.lean
 'BLTP.speed_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Path.major' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -32,25 +32,21 @@ lean -j1 -o Motion.olean Motion.lean
 'BLTP.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Solution.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Decay.olean Decay.lean
+lean -j4 -o Decay.olean Decay.lean
 'BLTP.Bessel.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.dloss' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Bound.olean Bound.lean
+lean -j4 -o Bound.olean Bound.lean
 'BLTP.History.ratioD' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.History.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.History.force' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o PC4751.olean PC4751.lean
+lean -j4 -o PC4751.olean PC4751.lean
 'BLTP.Solution.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Solution.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.pc4751' depends on axioms: [propext, Classical.choice, Quot.sound]
-lean -j1 -o Asymptotic.olean Asymptotic.lean
+lean -j4 -o Asymptotic.olean Asymptotic.lean
 'BLTP.Solution.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Solution.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'BLTP.Solution.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
-python -I verify.py
-P(5) bracket: -17470274417/266355081216 -76902383/1189085184
-K(5) bracket: 138379/99090432 36334393/19025362944
-Modified energy bound at 5: 63917/97000
-Primitive L1 norm bound: 7/2
-Maximum correction relative to the applied field: 7/16
-Margin at first contact: 1/16
+lean -j4 -o Dimensional.olean Dimensional.lean
+lean -j4 -o Original.olean Original.lean
+'BLTP.pc4751_physical' depends on axioms: [propext, Classical.choice, Quot.sound]

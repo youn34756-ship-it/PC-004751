@@ -116,3 +116,6 @@ The output is zero on the past and bounded by one in absolute value because the 
 
 The same normalization of the kernel and invariant-distance coordinate was developed in our companion study of negative bare mass, PC-5596. The present argument needs the stronger integrable decay estimate (2), a two-sided estimate proportional to $E$ and a different momentum equation. This directory includes all required proofs.
 
+## Final Lean theorem
+
+The theorem `BLTP.pc4751_physical` in `Original.lean` uses `MotionLaw` from `Dimensional.lean`. The solution class consists of continuously differentiable trajectories with subluminal velocity, zero past and the pointwise momentum equation at every positive time. The integral is a limit with its lower endpoint tending to negative infinity. The numerator in the history density vanishes at the upper endpoint. The Lean quotient assigns zero there. For earlier times the invariant distance is strictly positive. `Path.history` changes variables on finite intervals before taking the limit. `Solution.restore` proves the physical equation. Conversely `MotionLaw.normalize` reconstructs momentum from velocity and `MotionLaw.reduce` identifies the improper integral and recovers the normalized derivative. Thus uniqueness applies to every trajectory in this class.

@@ -10,3 +10,6 @@ All times UTC, 2026-12-26. This repository builds on our same-session [PC-5596 c
 
 - 17:35–17:36. Resolved a composition rewrite and made the sign of a quotient explicit in the lag comparison. Replayed seven modules from source in a fresh directory. The 42 axiom reports use only propext, Classical.choice and Quot.sound. The independent scalar check also passed. Rechecked the issue tracker with no match for this number. No official checker is supplied.
 
+## 2026-12-27 · Full statement replay
+
+Proved both directions of the time, velocity and momentum transformations, including the improper integral. Added BLTP.pc4751_physical for the dimensional problem. Rebuilt all 9 modules in an empty directory using Lean 4.35.0, four threads and the pinned Mathlib cache. Compared sources byte for byte. All 43 dependency reports used only standard axioms. The independent arithmetic checks passed. No official checker is provided.

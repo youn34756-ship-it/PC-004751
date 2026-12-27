@@ -2,7 +2,7 @@
 
 For every nonzero constant field, the exact longitudinal trajectory exists uniquely and moves strictly forward at every positive time when 0 < κe²/(m_b c²) ≤ 1/16. Its velocity increases to c. Its displacement lags a light ray by a finite positive limiting distance, with an O(1/t) remainder.
 
-[Analytic solution](submission/Proof.md) · [Lean main theorem](submission/PC4751.lean) · [Asymptotics](submission/Asymptotic.lean) · [Local replay](check_output.txt)
+[Analytic solution](submission/Proof.md) · [Lean main theorem](submission/Original.lean) · [Asymptotics](submission/Asymptotic.lean) · [Local replay](check_output.txt)
 
 The proof controls the full history. A change to invariant distance makes the transformed history derivative proportional to the earlier momentum derivative. A decreasing Bessel energy gives an integrable bound on the primitive of the kernel. The resulting self-force estimate scales with the applied field and excludes a first exit from a strictly positive acceleration interval.
 
@@ -11,7 +11,7 @@ The proof controls the full history. A change to invariant distance makes the tr
 - `BLTP.pc4751` takes arbitrary dimensionless drive E > 0 and coupling b in (0,1/16]. It proves existence, uniqueness, momentum bounds, the rest history, positive physical velocity and the terminal limit.
 - `BLTP.Solution.forward`, `BLTP.Solution.deficit` and `BLTP.Solution.lag` prove strict increase, the inverse-square velocity deficit bound and existence of a finite positive position lag with an explicit remainder in dimensionless units.
 - `Foundation.lean` defines the kernel by its power series. `Geometry.lean` proves the exact change of variables. `Motion.lean` constructs the global solution with an exponential weight. `Decay.lean` and `Bound.lean` prove the force bounds.
-- The formal entry point is the normalized longitudinal retarded equation (1) of the written solution. The reduction from the physical field formula and the conversion of the dimensionless lag to physical length are written out there. The threshold is sufficient. No optimality is claimed.
+- [MotionLaw](submission/Dimensional.lean) specifies the longitudinal momentum equation in physical time with the full improper integral. `BLTP.pc4751_physical` in [Original.lean](submission/Original.lean) proves the result in physical units. Both directions of the change of variables are checked. The field-to-longitudinal reduction is explained in §1. The coupling threshold is sufficient.
 
 ## Reproduce
 
